@@ -3,8 +3,7 @@ cask "hammock" do
   version "2026.15.0,1831"
   sha256 "ce35925bf00b9b0fc60bcba5a70c2bb22dd4853471bc417115b9c61f21a831b0"
 
-  url "https://github.com/homegrownsw/hammock/releases/download/Mac-v#{version.csv.first}-r#{version.csv.second}/Hammock-#{version.csv.second}.zip",
-      verified: "github.com/homegrownsw/hammock/"
+  url "https://github.com/homegrownsw/hammock/releases/download/Mac-v#{version.csv.first}-r#{version.csv.second}/Hammock-#{version.csv.second}.zip"
   name "Hammock"
   desc "Terminals, coding agents, browsers and simulators, always on"
   homepage "https://homegrownsw.com/hammock/"
