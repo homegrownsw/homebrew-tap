@@ -1,7 +1,7 @@
 # Written by scripts/homebrew-cask in homegrownsw/hammock at each Mac release: change it there, not here.
 cask "hammock" do
-  version "2026.16.0,1896"
-  sha256 "98320d53125a17d850a06c9970a0626b6b88ab4fa0ff3c50baa8d6e5bd481352"
+  version "2026.17.0,1917"
+  sha256 "bddcc3706f6ea413c25aef082af2904ae9bc0481c69ad65030e8551398841d89"
 
   url "https://github.com/homegrownsw/hammock/releases/download/Mac-v#{version.csv.first}-r#{version.csv.second}/Hammock-#{version.csv.second}.zip"
   name "Hammock"
